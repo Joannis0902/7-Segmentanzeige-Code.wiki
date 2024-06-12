@@ -9,7 +9,7 @@
 #define i2cseg7x2cmsb1 (0x4A>>1)
 #define i2cseg7x2dlsb1 (0x4C>>1)
 #define i2cseg7x2dmsb1 (0x4E>>1)
-
+ 
 // 8574AT optional
 #define i2cseg7x2alsb2 (0x70>>1)
 #define i2cseg7x2amsb2 (0x72>>1)
